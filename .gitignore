@@ -1,0 +1,16 @@
+__pycache__
+*.py[cod]
+*.env
+.env
+.env.local
+node_modules/
+dist/
+.vscode/
+.idea/
+venv/
+env/
+.DS_Store
+*.db
+ml_service/venv/
+ml_service/yolov8n.pt
+.venv/
